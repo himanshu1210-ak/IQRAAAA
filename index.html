@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday Iqra</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Start Screen -->
+  <div class="start-screen" id="startScreen" style="display: flex;">
+    <h1>Are you ready for this</h1>
+    <div class="buttons">
+      <button onclick="showBirthday()">Yes</button>
+      <button onclick="showBirthday()">Yes</button>
+    </div>
+  </div>
+
+  <!-- Birthday Screen -->
+  <div class="birthday-screen" id="birthdayScreen">
+    <img src="cat.png" alt="Cat" class="cat-png" />
+    <p class="subtext">Its your birthday HUNNY BUNNY !!!!!! YAYAYAYAYAYAYAYAYAYA........ 🌻</p>
+    <h1 class="birthday-wish">
+      HAAAPPPPYYYY BIRTHDAYYYYY MISTI DOI ❤️
+      <img src="balloon.png" alt="balloon" class="balloon-img" />
+      ❤️
+    </h1>
+    <div class="buttons">
+      <button onclick="showCake()">Go to Cake</button>
+    </div>
+  </div>
+
+  <!-- Cake Screen -->
+  <div class="cake-screen" id="cakeScreen">
+    <div class="cake-wrapper" onclick="showEnvelope()">
+      <img src="cake.png" alt="Cake" class="cake-img" />
+      <div class="candle-container">
+        <img src="candle.png" alt="Candle" class="candle" />
+        <img src="flame.gif" alt="Flame" class="flame" />
+              </div>
+    </div>
+  </div>
+
+  <!-- Envelope Screen -->
+  <div id="envelope-screen" class="screen">
+    <div class="envelope-wrapper" style="position: relative; display: inline-block;">
+        <img src="envelope.png" alt="Envelope" class="envelope-img" id="envelope">
+        <img src="happy.png" alt="Welcome Image" class="welcome-img"
+        class="welcome-img" id="welcomeImage" />
+        <div class="envelope-text"></div>
+      </div>
+      <button class="open-letter-btn"
+      onclick="openLetter()">Open the Letter</button>
+    
+    <div id="letter" class="letter-box hidden">
+      <p><strong>A VERY HAPPY BIRTHDAY TO YOU IQRA</strong></p>
+      <p>I hope it's the best day for you. and stay smiling always be happy get everything u want in life blah blah blah.... everyone gonna say these wishese I think ki ye bahut purana and boring sa bhi ho gaya hai assi keh re h ki tussi khub masti  badmashi karo jo man aye wo karo kudo phano hasso gao chillao, coz its your THE IQRA ka birthday hai happy birthday IQRAA ZIII.  Enjoy your day. LY bye ❤️🎉</p>
+    </div>
+  
+    <div class="button-container hidden"
+    id="buttonContainer">
+      <button class="download-btn">Download This Letter</button>
+      <button class="restart-btn">Restart</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const flame = document.querySelector(".flame");
+  if (flame) {
+      flame.addEventListener('click', function () {
+        flame.style.opacity = '0';  // make it fade out
+        flame.style.transition = 'none';
+      });
+    }
+    });
+  </script>
+</body>
+</html>

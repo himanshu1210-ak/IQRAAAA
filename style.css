@@ -1,0 +1,257 @@
+body {
+  margin: 0;
+  font-family: Aharoni, serif;
+  background: url('bg.jpg') center/cover no-repeat;
+  overflow: hidden;
+}
+
+.start-screen,
+.birthday-screen,
+
+
+.cake-screen,
+.envelope-screen {
+  display: none;
+  height: 100vh;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.welcome-img {
+  max-width: 80%;
+  width: 400px;
+  height: auto;
+  margin: 20px 0;
+  display: block;
+}
+.start-screen h1 {
+  color: black;
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+.buttons button {
+  background: goldenrod;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 30px;
+  margin: 10px;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.birthday-wish {
+  font-family: 'Bauhaus 93', serif;
+  font-size: 3em;
+  color: crimson;
+  text-shadow: 2px 2px 5px lightcoral;
+  text-align: center;
+  transform: rotate(-8deg);
+  display: inline-block;
+  position: relative;
+  animation: floatText 4s ease-in-out infinite;
+  margin-top: 50px;
+}
+
+@keyframes floatText {
+  0%, 100% {
+    transform: rotate(-8deg) translateY(0);
+  }
+  50% {
+    transform: rotate(-10deg) translateY(-10px);
+  }
+}
+
+.balloon-img {
+  width: 200px;
+  vertical-align: top;
+  transform: translateY(-30px);
+  animation: floatBalloon 3s ease-in-out infinite;
+  margin: 0 5px;
+}
+
+@keyframes floatBalloon {
+  0%, 100% {
+    transform: translateY(-30px);
+  }
+  50% {
+    transform: translateY(-45px);
+  }
+}
+
+.cat-png {
+  width: 160px;
+  margin: 20px 0;
+}
+
+.subtext {
+  font-size: 1.2rem;
+  color: black;
+}
+
+.cake-wrapper {
+  position: relative;
+  width: fit-content;
+  margin-top: 20px;
+}
+
+.cake-img {
+  display: block;
+  width: 400px;
+  position: relative;
+  z-index: 10;
+}
+
+.candle-container {
+  position: absolute;
+  top: -110px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 200px;
+  z-index: 8;
+  pointer-events: none;
+  display: none;
+}
+
+.cake-screen .candle-container {
+  display: block;
+}
+
+.candle {
+  width: 100%;
+  height: auto;
+  position: absolute;
+  bottom: 0;
+  z-index: 5;
+}
+
+.flame {
+  position: absolute;
+  top: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40px;
+  height: auto;
+  z-index: 10;
+  transition: opacity 0.3s ease;
+}
+
+.candle-container:hover .flame {
+  opacity: 0;
+}
+
+.envelope-screen {
+  display: flex; /* If not already */
+  flex-direction: column;
+  background: white;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.envelope {
+  width: 300px;
+  height: 200px;
+  background: #fce4ec;
+  border: 2px solid #d81b60;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.letter {
+  display: none;
+  background: #fff;
+  padding: 20px;
+  width: 80%;
+  max-width: 500px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  font-size: 1rem;
+  color: #111;
+  text-align: center;
+}
+
+.download-btn,
+.restart-btn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: crimson;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-family: Constantia;
+}
+
+.envelope-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.envelope-img {
+  width: 300px;
+  height: auto;
+  transition: transform 0.4s ease;
+  cursor: pointer;
+  display: block;
+  margin: 0 auto;
+  position: relative;
+}
+
+.envelope-img-hover{
+  transform: scale(1.05);
+}
+
+.envelope-img {
+  width: 200px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  display: block;
+  margin: 0 auto;
+}
+
+.letter-box {
+  width: 90%;
+  max-width: 400px;
+  background-color: #fbd0d9;
+  padding: 20px;
+  margin: 20px auto;
+  border: 2px solid #e88da5;
+  border-radius: 10px;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  text-align: center;
+  transition: opacity 0.5s ease;
+}
+
+.hidden {
+  display: none;
+}
+
+
+.envelope-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-weight: bold;
+  color: black;
+  font-size: 1.2rem;
+  pointer-events: none;
+}
+
+.open-letter-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: mediumvioletred;
+  color: goldenrod;
+  font-size: 1rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
